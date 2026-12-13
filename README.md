@@ -2,7 +2,7 @@
 
 <h1 align="center">Juan Marcel Campos</h1>
 <h4 align="center"> ⇨ Geology, Cartography,  and Geospatial Data Science</h4>
-<h6 align="right">Page Updated on January, 2026</h6>
+<h6 align="right">Page Updated on December, 2026</h6>
 
 ---
 ## About Me
@@ -25,6 +25,26 @@ Driving software development and data efficiency by enhancing and updating exist
 
 
 #### <ins>New</ins>
+   - **NEW & UPDATED: Advanced Web Applications** - A collection of scientific web platforms for geologic research, field surveying, remote sensing, geophysics, hydrology, and research data management. See the [Geosciences & Research Global Center](https://www.jmarcelphotography.com/geologygeospatial).
+      - **CAMPOS GNSS v3** - Receiver connectivity, satellite and RTK monitoring, field surveys and spatial exports. [Link](https://gnss.jmarcelphotography.com/)
+      - **Spectra Imagery Workstation** - Satellite image compositing, spectral analysis, classification and scientific raster exports — **Invitation required**. [Link](https://imagery.jmarcelphotography.com/)
+      - **Geomaterial Enricher v3.2.0** - Structured geological attributes extracted from descriptions, with interpretation review and CSV workflows — **Invitation required**. [Link](https://geomaterial.jmarcelphotography.com/)
+      - **GeoRAG Remote** - Evidence-linked research queries, source archives and geological ontology exploration — **Private**. [Link](https://georag.jmarcelphotography.com/)
+      - **Aeromagnetics** - Magnetic data visualization, transformations and geological interpretation. [Link](https://aeromagnetics.jmarcelphotography.com/)
+      - **USGS Watershed App** - Stream gauge and flood analysis — **Invitation required**. [Link](https://usgswatergauge.jmarcelphotography.com/)
+      - **Mesh Navigator** - Mesh device dashboard. [Link](https://mesh.jmarcelphotography.com/)
+      - **Write Lab / Writenotes** - Scientific writing review and revision history — **Invitation required**. [Link](https://writelab.jmarcelphotography.com/)
+      - **Citation Lab** - Reference discovery, bibliographies and citation exports — **Invitation required**. [Link](https://citationlab.jmarcelphotography.com/)
+      - **Scan Raster Lab** - Raster preprocessing. [Link](https://scan-rasterlab.jmarcelphotography.com/)
+      - **WireLab / Geophysical Log Lab** - Scanned well-log digitization, depth calibration and curve extraction — **Invitation required**. [Link](https://wirelab.jmarcelphotography.com/)
+      - **Metadata Lab** - Geospatial metadata editing, XML generation and reusable templates — **Invitation required**. [Link](https://metadatalab.jmarcelphotography.com/)
+      - **PDF Metadata Lab** - PDF metadata workspace. [Link](https://pdfmetadatalab.jmarcelphotography.com/)
+      - **TWDB BRACS Explorer** - BRACS well exploration. [Link](https://twdbbracs.jmarcelphotography.com/)
+      - **Color Lab v2** - Color research and design tools. [Link](https://color-lab.jmarcelphotography.com/)
+      - **Geomaterial Explorer** - Geological mapping and geomaterial exploration. [Link](https://geology.jmarcelphotography.com/)
+
+   *Access note: Some platforms require an invitation or remain under development.*
+
    - **UPDATED: Aeromagnetics Interpretation Web Application** - is a web-based geophysical platform for aeromagnetic data processing, visualization, and interpretation. It integrates GIS mapping, magnetic transformations, spectral analysis, structural interpretation, anomaly detection, geological profiling, and scientific data exports. Here is the ["Youtube"](https://youtu.be/r9Id7Bn-6_4)
    - **UPDATED: Map Neatline Toolkit** -mutiple improvements: gridded version, autodetection of hemisphere, corrections to processes, input updates. Updated by popular demand (myself), this version 4.2 will improve your idea of what a rectangle really is. [Link](https://www.dropbox.com/scl/fi/tflazuzs75u2nah0zo60c/Map-Neatline-Tool-Public.zip?rlkey=fbbbf66shwcul36ent0o0329u&st=m0g6ykq1&dl=0)
    - **NEW: CAMPOS GNSS Console - Platform Website** -fully functional GNSS data collector with various methods of survey point, line, and elevation capture. See: [see link](https://www.linkedin.com/posts/juan-marcel-c-3566052a8_gnss-gps-gis-ugcPost-7482108774426648576-xxkf/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEog67IBqk6ZCVFlEwznDR7buCvH9lgSdZs)
